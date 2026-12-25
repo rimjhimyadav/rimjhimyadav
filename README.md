@@ -1,16 +1,20 @@
 # Rimjhim Yadav
 
-Hey! 👋 I write frontend code, mostly JavaScript and React, and I just finished my MCA.
+Hey! 👋 I'm a full stack developer, strongest in React and TypeScript, and I just finished my MCA.
 
 Most of my projects started as "can I build that?" A movie and anime tracker because I watch
 way too much anime, a Pokédex because who doesn't like Pokémon, and a country quiz
 because I'm really bad at flags 😅
 
 **Right now**
-- 🔨 building bigger projects with React and TypeScript
-- 💼 open to frontend developer roles
+- 🔨 building a full stack project with a database and login
+- 📚 learning PostgreSQL, AWS and how to add LLM features to apps
+- 💼 open to full stack and frontend roles, remote or on-site
 
-**Tech I use:** JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap, Node.js, Git
+**Tech I use**
+- **Frontend:** React, Next.js, TypeScript, JavaScript, Zustand, Tailwind CSS, HTML, CSS
+- **Backend:** Node.js, Express.js, MongoDB, SQL, REST APIs
+- **Tools:** Git, GitHub Actions, Docker, Vite, Vitest
 
 **Things I've built**
 - [Portfolio](https://github.com/rimjhimyadav/rimjhimyadav.github.io) - my portfolio site, made with React, Vite and Tailwind CSS ([live](https://rimjhimyadav.github.io))
